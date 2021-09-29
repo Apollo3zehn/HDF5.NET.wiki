@@ -8,6 +8,16 @@ Intel Core i7-8650U CPU 1.90GHz (Kaby Lake R), 1 CPU, 8 logical and 4 physical c
   DefaultJob : .NET 5.0.10 (5.0.1021.41214), X64 RyuJIT
 ```
 
+## Legends
+- N : Length of buffer to be uncompressed
+- Mean : Arithmetic mean of all measurements
+- Error : Half of 99.9% confidence interval
+- StdDev : Standard deviation of all measurements
+- Median : Value separating the higher half of all measurements (50th percentile)
+- Ratio : Mean of the ratio distribution ([Current]/[Baseline])
+- RatioSD : Standard deviation of the ratio distribution ([Current]/[Baseline])
+- 1 us : 1 Microsecond (0.000001 sec)
+
 |                 Method |        N |            Mean |         Error |        StdDev |          Median | Ratio | RatioSD |
 |----------------------- |--------- |----------------:|--------------:|--------------:|----------------:|------:|--------:|
 | MicrosoftDeflateStream |        1 |       857.22 ns |      6.897 ns |      5.760 ns |       857.56 ns |  1.00 |    0.00 |
@@ -29,3 +39,4 @@ Intel Core i7-8650U CPU 1.90GHz (Kaby Lake R), 1 CPU, 8 logical and 4 physical c
 | MicrosoftDeflateStream | 10000000 | 2,069,367.83 ns | 29,810.212 ns | 27,884.491 ns | 2,061,542.38 ns |  1.00 |    0.00 |
 |    SharpZipLibInflater | 10000000 | 2,458,626.00 ns | 26,972.559 ns | 23,910.471 ns | 2,464,160.16 ns |  1.19 |    0.02 |
 |    Intel_ISA_L_Inflate | 10000000 | 1,911,812.90 ns | 23,110.974 ns | 21,618.020 ns | 1,906,020.31 ns |  0.92 |    0.01 |
+
