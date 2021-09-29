@@ -16,7 +16,6 @@ Intel Core i7-8650U CPU 1.90GHz (Kaby Lake R), 1 CPU, 8 logical and 4 physical c
 - Median : Value separating the higher half of all measurements (50th percentile)
 - Ratio : Mean of the ratio distribution ([Current]/[Baseline])
 - RatioSD : Standard deviation of the ratio distribution ([Current]/[Baseline])
-- 1 us : 1 Microsecond (0.000001 sec)
 
 |                 Method |        N |            Mean |         Error |        StdDev |          Median | Ratio | RatioSD |
 |----------------------- |--------- |----------------:|--------------:|--------------:|----------------:|------:|--------:|
